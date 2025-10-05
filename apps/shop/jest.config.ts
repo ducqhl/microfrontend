@@ -1,5 +1,5 @@
 export default {
-  displayName: '@microfrontend/microfrontend',
+  displayName: '@microfrontend/shop',
   preset: '../../jest.preset.js',
   setupFilesAfterEnv: ['<rootDir>/src/test-setup.ts'],
   transform: {

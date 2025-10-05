@@ -4,7 +4,7 @@ import { reactRouter } from '@react-router/dev/vite';
 
 export default defineConfig(() => ({
   root: __dirname,
-  cacheDir: '../../node_modules/.vite/apps/microfrontend',
+  cacheDir: '../../node_modules/.vite/apps/shop',
   server: {
     port: 4200,
     host: 'localhost',
